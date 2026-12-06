@@ -243,6 +243,4 @@ abstract class ServerlessShortshaPlugin implements Plugin {
 }
 
 
-export type { Labelled as ShortLabel };
-
 export default ServerlessShortshaPlugin;
