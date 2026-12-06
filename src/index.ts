@@ -37,7 +37,7 @@ export interface LambdaVersionResource {
  */
 class ServerlessShortshaPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
-  public name: string = 'serverless-shortsha-plugin';
+  public readonly name: string = 'serverless-shortsha-plugin';
   private readonly stage: string;
 
   constructor(
