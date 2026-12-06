@@ -130,9 +130,7 @@ abstract class ServerlessShortshaPlugin implements Plugin {
     }
   }
 
-  formatTag(name: string): string {
-    return name;
-  }
+  abstract formatTag(name: string): string;
 
   /**
    * Adds the alias custom resource and one `version-<sha>` alias per published Lambda version to the template.
