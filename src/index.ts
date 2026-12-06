@@ -16,7 +16,7 @@ export interface Labelled {
 }
 
 export enum Region {
-  Us = 2,
+  Us = 5,
   Ap = 3,
 }
 
