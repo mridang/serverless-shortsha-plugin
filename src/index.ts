@@ -44,6 +44,7 @@ abstract class ServerlessShortshaPlugin implements Plugin {
     private readonly serverless: Serverless,
     private readonly options: Serverless.Options,
     private readonly logging: Plugin.Logging,
+    cache?: Map<string, string>,
   ) {
     this.hooks = {
       'after:package:initialize': this.addEnvironmentVariable.bind(this),
