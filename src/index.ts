@@ -26,7 +26,7 @@ async function readLambdaSource(): Promise<string> {
 }
 
 /** The part of a Lambda version resource that names the function it versions. */
-interface LambdaVersionResource {
+export interface LambdaVersionResource {
   Type: string;
   Properties: { FunctionName: { Ref: string } };
 }
