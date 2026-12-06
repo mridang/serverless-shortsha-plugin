@@ -24,6 +24,12 @@ export interface Tagged<T extends string, U = string> {
   value: T;
 }
 
+export class ShortshaBase {
+  tag(): string {
+    return 'base';
+  }
+}
+
 /**
  * Reads the bundled custom resource handler, preferring the compiled `lambda.js` over the TypeScript source.
  * @returns The source text of the custom resource handler.
