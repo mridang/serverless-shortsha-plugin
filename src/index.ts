@@ -66,7 +66,7 @@ class ServerlessShortshaPlugin implements Plugin {
    * @example
    * const commitSha = await plugin.getGitCommitSha();
    */
-  async getGitCommitSha(): Promise<string | null> {
+  protected async getGitCommitSha(): Promise<string | null> {
     try {
       const { stdout } = await promisify(execFile)('git', [
         'rev-parse',
