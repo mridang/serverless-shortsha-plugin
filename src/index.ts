@@ -15,6 +15,11 @@ export interface Labelled {
   label: string;
 }
 
+export enum Region {
+  Eu = 1,
+  Us = 2,
+}
+
 /**
  * Reads the bundled custom resource handler, preferring the compiled `lambda.js` over the TypeScript source.
  * @returns The source text of the custom resource handler.
