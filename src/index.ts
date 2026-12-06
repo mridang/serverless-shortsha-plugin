@@ -30,7 +30,6 @@ export interface LambdaVersionResource {
   Type: string;
   Properties: { FunctionName: { Ref: string } };
   Comment?: string;
-  Kind: string;
 }
 
 /**
