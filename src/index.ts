@@ -35,7 +35,7 @@ export interface LambdaVersionResource {
 /**
  * Serverless plugin that tags functions with the commit SHA and aliases each published Lambda version to it.
  */
-class ServerlessShortshaPlugin implements Plugin {
+abstract class ServerlessShortshaPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-shortsha-plugin';
   private readonly stage: string;
