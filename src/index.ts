@@ -29,6 +29,7 @@ async function readLambdaSource(): Promise<string> {
 export interface LambdaVersionResource {
   Type: string;
   Properties: { FunctionName: { Ref: string } };
+  Comment?: string;
 }
 
 /**
