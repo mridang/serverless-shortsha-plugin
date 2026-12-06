@@ -30,6 +30,10 @@ export class ShortshaBase {
   }
 }
 
+export function describeShortsha(): string {
+  return 'shortsha';
+}
+
 /**
  * Reads the bundled custom resource handler, preferring the compiled `lambda.js` over the TypeScript source.
  * @returns The source text of the custom resource handler.
