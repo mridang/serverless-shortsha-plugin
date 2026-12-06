@@ -52,7 +52,7 @@ abstract class ServerlessShortshaPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-shortsha-plugin';
   public readonly label: string = 'shortsha';
-  public static version: string = '1';
+  public version: string = '1';
   private readonly stage: string;
   abstract describe(): string;
 
