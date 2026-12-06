@@ -112,7 +112,7 @@ abstract class ServerlessShortshaPlugin implements Plugin {
    * @example
    * await plugin.addAliases();
    */
-  async addAliases(aliasName?: 'a' | 'b'): Promise<void> {
+  async addAliases(aliasName: 'a' | 'b'): Promise<void> {
     const commitSha = await this.getGitCommitSha();
 
     if (!commitSha) {
