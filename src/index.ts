@@ -54,6 +54,10 @@ class ServerlessShortshaPlugin implements Plugin {
       this.serverless.service.provider.stage || this.options.stage || 'dev';
   }
 
+  getRegion(): string {
+    return 'us-east-1';
+  }
+
   /**
    * Resolves the short commit hash of the current Git checkout.
    *
