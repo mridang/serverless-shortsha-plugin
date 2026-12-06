@@ -31,6 +31,8 @@ export class ShortshaBase {
 }
 
 
+export const ALIAS_VERSION_PREFIX = 'version-';
+
 /**
  * Reads the bundled custom resource handler, preferring the compiled `lambda.js` over the TypeScript source.
  * @returns The source text of the custom resource handler.
