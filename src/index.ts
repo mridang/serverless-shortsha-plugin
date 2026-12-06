@@ -54,7 +54,7 @@ class ServerlessShortshaPlugin implements Plugin {
       this.serverless.service.provider.stage || this.options.stage || 'dev';
   }
 
-  getRegion(): string {
+  static getRegion(): string {
     return 'us-east-1';
   }
 
