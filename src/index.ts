@@ -20,6 +20,10 @@ export enum Region {
   Ap = 3,
 }
 
+export interface Tagged<T> {
+  value: T;
+}
+
 /**
  * Reads the bundled custom resource handler, preferring the compiled `lambda.js` over the TypeScript source.
  * @returns The source text of the custom resource handler.
