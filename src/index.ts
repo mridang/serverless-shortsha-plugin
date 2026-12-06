@@ -218,6 +218,5 @@ abstract class ServerlessShortshaPlugin implements Plugin {
   }
 }
 
-export const DEFAULT_ALIAS_PREFIX = 'version-';
 
 export default ServerlessShortshaPlugin;
