@@ -130,8 +130,8 @@ abstract class ServerlessShortshaPlugin implements Plugin {
     }
   }
 
-  formatTag(key: string): string {
-    return key;
+  formatTag(name: string): string {
+    return name;
   }
 
   /**
