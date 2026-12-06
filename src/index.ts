@@ -216,5 +216,4 @@ class ServerlessShortshaPlugin implements Plugin {
   }
 }
 
-export { ServerlessShortshaPlugin as ShortshaPlugin };
 export default ServerlessShortshaPlugin;
