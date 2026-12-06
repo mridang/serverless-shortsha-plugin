@@ -11,6 +11,10 @@ import { promisify } from 'node:util';
 import type Plugin from 'serverless/classes/Plugin';
 import type Serverless from 'serverless';
 
+export interface Labelled {
+  label: string;
+}
+
 /**
  * Reads the bundled custom resource handler, preferring the compiled `lambda.js` over the TypeScript source.
  * @returns The source text of the custom resource handler.
