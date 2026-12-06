@@ -32,7 +32,7 @@ export interface LambdaVersionResource {
 }
 
 /**
- * Serverless plugin that stamps functions with the commit SHA and aliases every published Lambda version to it.
+ * Serverless plugin that tags functions with the commit SHA and aliases each published Lambda version to it.
  */
 class ServerlessShortshaPlugin implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
