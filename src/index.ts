@@ -34,7 +34,7 @@ interface LambdaVersionResource {
 /**
  * Serverless plugin that stamps functions with the commit SHA and aliases every published Lambda version to it.
  */
-class ServerlessShortshaPlugin implements Plugin {
+class ServerlessShortshaPluginV2 implements Plugin {
   public readonly hooks: Plugin.Hooks = {};
   public readonly name: string = 'serverless-shortsha-plugin';
   private readonly stage: string;
@@ -47,7 +47,7 @@ class ServerlessShortshaPlugin implements Plugin {
     this.hooks = {
       'after:package:initialize': this.addEnvironmentVariable.bind(this),
       'after:aws:package:finalize:mergeCustomProviderResources':
-        this.addAliases.bind(this),
+        this.attachAliases.bind(this),
     };
     this.stage =
       this.serverless.service.provider.stage || this.options.stage || 'dev';
@@ -104,9 +104,9 @@ class ServerlessShortshaPlugin implements Plugin {
    *
    * Nothing is added when the commit SHA cannot be determined, and the compiled template is left untouched.
    * @example
-   * await plugin.addAliases();
+   * await plugin.attachAliases();
    */
-  async addAliases(): Promise<void> {
+  async attachAliases(): Promise<void> {
     const commitSha = await this.getGitCommitSha();
 
     if (!commitSha) {
@@ -211,4 +211,4 @@ class ServerlessShortshaPlugin implements Plugin {
   }
 }
 
-export default ServerlessShortshaPlugin;
+export default ServerlessShortshaPluginV2;
